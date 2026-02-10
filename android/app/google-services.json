@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "755774918537",
+    "project_id": "contact-manager-app654a",
+    "storage_bucket": "contact-manager-app654a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:755774918537:android:c81df156ba63fef9495b58",
+        "android_client_info": {
+          "package_name": "contact_manager.almomani.contact_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCThql6Ixixl1hBLKu7ZbVLB2AmZk9N7k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
